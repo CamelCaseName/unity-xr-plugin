@@ -1,0 +1,53 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "F:/Lenny/source/repos/unity-xr-plugin/lib/x64/openvr_api.dll"
+		},
+		{
+			"path" : "F:/Lenny/source/repos/unity-xr-plugin/lib/x64/openvr_api.lib"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 150,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "openvr_api::@6890427a1f51a3e7e1df",
+	"imported" : true,
+	"local" : true,
+	"name" : "openvr_api",
+	"nameOnDisk" : "openvr_api.dll",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "SHARED_LIBRARY"
+}

@@ -1,0 +1,13 @@
+# ninja log v7
+22	177	8202835736641203	CMakeFiles/XRSDKOpenVR.dir/CommonHeaders/ProviderInterface/XRMath.cpp.obj	bf0d347455e5950c
+19	276	8202835736601208	CMakeFiles/XRSDKOpenVR.dir/CommonHeaders/UnityInterfaces.cpp.obj	c8e5cb0fa877931d
+5	543	8202835736460465	CMakeFiles/XRSDKOpenVR.dir/Providers/OpenVRSystem.cpp.obj	43b669bac864f742
+8	581	8202835736489195	CMakeFiles/XRSDKOpenVR.dir/Providers/UserProjectSettings.cpp.obj	c4c9a1fa4f5b8e74
+15	641	8202835736564970	CMakeFiles/XRSDKOpenVR.dir/Providers/Input/Input.cpp.obj	eee75bf5116bc53e
+2	670	8202835736430475	CMakeFiles/XRSDKOpenVR.dir/Providers/dllmain.cpp.obj	3edba047d8012746
+11	695	8202835736519936	CMakeFiles/XRSDKOpenVR.dir/Providers/Display/Display.cpp.obj	d49cd0b907c0beb9
+696	4721	8202835771675694	F:/Lenny/source/repos/unity-xr-plugin/com.valve.openvr/Runtime/x64/XRSDKOpenVR.dll	60f8ad8c3cdc00d4
+696	4721	8202835771675694	F:/Lenny/source/repos/unity-xr-plugin/com.valve.openvr/Runtime/x64/XRSDKOpenVR.lib	60f8ad8c3cdc00d4
+11	690	8202838937141139	CMakeFiles/XRSDKOpenVR.dir/Providers/Display/Display.cpp.obj	d49cd0b907c0beb9
+691	1313	8202838943941495	F:/Lenny/source/repos/unity-xr-plugin/com.valve.openvr/Runtime/x64/XRSDKOpenVR.dll	60f8ad8c3cdc00d4
+691	1313	8202838943941495	F:/Lenny/source/repos/unity-xr-plugin/com.valve.openvr/Runtime/x64/XRSDKOpenVR.lib	60f8ad8c3cdc00d4

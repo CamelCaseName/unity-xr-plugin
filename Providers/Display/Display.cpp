@@ -897,7 +897,7 @@ void OpenVRDisplayProvider::SetupRenderPass( const vr::EVREye eEye, const UnityX
 	UnityXRNextFrameDesc::UnityXRRenderPass &renderPass = pTargetFrame->renderPasses[nRenderPasses];
 	renderPass.textureId = m_UnityTextures[m_nCurFrame % m_nNumStages][nTextureIndex];
 	renderPass.renderParamsCount = nRenderParamsCount;
-	renderPass.cullingPassIndex = nRenderPasses;
+	renderPass.cullingPassIndex = 0;
 
 	// Setup base render pass parameters
 	UnityXRNextFrameDesc::UnityXRRenderPass::UnityXRRenderParams &renderParams = renderPass.renderParams[nParamsCount];
